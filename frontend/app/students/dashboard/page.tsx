@@ -70,7 +70,7 @@ const universities = [
 
 // Placeholder emails. Replace with real emails from official university pages.
 const professorList = [
-  { name: "Dr. Sarah Ahmed", universityId: "uoft", field: "Artificial Intelligence", email: "sarah.ahmed@uoft.example" },
+  { name: "Dr. Ahmed", universityId: "uoft", field: "Artificial Intelligence", email: "ahmed@uoft.example" },
   { name: "Dr. Michael Chen", universityId: "uoft", field: "Computer Vision", email: "michael.chen@uoft.example" },
   { name: "Dr. James Wilson", universityId: "waterloo", field: "Computer Science", email: "james.wilson@waterloo.example" },
   { name: "Dr. Omar Siddiqui", universityId: "tum", field: "Data Science", email: "omar.siddiqui@tum.example" },
