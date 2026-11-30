@@ -4,6 +4,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import MyButton from "@/components/MyButton";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -22,7 +23,7 @@ export default function LoginPage() {
     } else if (mail === "admin@gmail.com" && password === PASSWORD) {
       router.push("/admin/dashboard");
     } else if (mail === "students@gmail.com" && password === PASSWORD) {
-      router.push("/students");
+      router.push("/my-emails");
     } else if (mail === "professors@gmail.com" && password === PASSWORD) {
       router.push("/professors");
     } else {
@@ -75,12 +76,12 @@ export default function LoginPage() {
             className="mt-1 w-full rounded-lg border border-[#0F2137]/20 bg-white px-4 py-3 text-sm outline-none focus:border-[#E4C484]"
           />
 
-          <button
-            type="submit" onClick={()=>{
-if(email.includes("admin")){
-  <Link href="/admin/DashBoard"></Link>
-}
-            }}
+          <button onClick={()=>{
+            console.log("button clicked")
+          }}
+              
+
+
             className="mt-6 w-full rounded-lg bg-[#f8ecd4] py-3 font-semibold text-[#0F2137] hover:opacity-90"
           >
             Login →

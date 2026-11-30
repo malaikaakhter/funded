@@ -1,11 +1,11 @@
 import Link from "next/link";
 
 const menu = [
-  { name: "Dashboard", href: "/dashboard", icon: "🏠" },
-  { name: "Professors", href: "/professors", icon: "🎓" },
-  { name: "My Emails", href: "/my-emails", icon: "✉️" },
-  { name: "Scholarships", href: "/scholarships", icon: "🏆" },
-  { name: "Profile", href: "/profile", icon: "👤" },
+  { name: "Dashboard", href: "/students/dashboard", icon: "🏠" },
+  { name: "Professors", href: "/students/professors", icon: "🎓" },
+  { name: "My Emails", href: "/students/my-emails", icon: "✉️" },
+  { name: "Scholarships", href: "/students/scholarships", icon: "🏆" },
+  { name: "Profile", href: "/students/profile", icon: "👤" },
 ];
 
 export default function Sidebar({ active }: { active: string }) {
